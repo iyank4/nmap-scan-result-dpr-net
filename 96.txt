@@ -1,0 +1,40 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-08-30 22:18 +0700
+Nmap scan report for 103.18.181.96
+Host is up (0.010s latency).
+Not shown: 974 closed tcp ports (reset)
+PORT      STATE    SERVICE      VERSION
+25/tcp    filtered smtp
+79/tcp    filtered finger
+80/tcp    open     tcpwrapped
+139/tcp   filtered netbios-ssn
+144/tcp   filtered news
+445/tcp   filtered microsoft-ds
+512/tcp   filtered exec
+646/tcp   filtered ldp
+1095/tcp  filtered nicelink
+1163/tcp  filtered sddp
+1334/tcp  filtered writesrv
+2034/tcp  filtered scoremgr
+2809/tcp  filtered corbaloc
+3517/tcp  filtered 802-11-iapp
+5414/tcp  filtered statusd
+5560/tcp  filtered isqlplus
+6510/tcp  filtered mcer-port
+7999/tcp  filtered irdmi2
+8383/tcp  filtered m2mservices
+9110/tcp  filtered unknown
+9535/tcp  filtered man
+10025/tcp filtered unknown
+27000/tcp filtered flexlm0
+31337/tcp filtered Elite
+49153/tcp filtered unknown
+49156/tcp filtered unknown
+Device type: specialized
+Running (JUST GUESSING): lwIP (85%)
+OS CPE: cpe:/a:lwip_project:lwip
+Aggressive OS guesses: lwIP 1.4.1 - 2.0.3 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 8 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 158.31 seconds

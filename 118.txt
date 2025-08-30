@@ -1,0 +1,35 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-08-30 22:18 +0700
+Warning: 103.18.181.118 giving up on port because retransmission cap hit (6).
+Nmap scan report for 103.18.181.118
+Host is up (0.012s latency).
+Not shown: 980 closed tcp ports (reset)
+PORT      STATE    SERVICE      VERSION
+25/tcp    filtered smtp
+80/tcp    open     tcpwrapped
+139/tcp   filtered netbios-ssn
+445/tcp   filtered microsoft-ds
+646/tcp   filtered ldp
+705/tcp   filtered agentx
+1036/tcp  filtered nsstp
+1055/tcp  filtered ansyslmd
+2607/tcp  filtered connection
+2998/tcp  filtered iss-realsec
+3737/tcp  filtered xpanel
+4899/tcp  filtered radmin
+5405/tcp  filtered pcduo
+5730/tcp  filtered unieng
+5922/tcp  filtered unknown
+8400/tcp  filtered cvd
+12000/tcp filtered cce4x
+20000/tcp filtered dnp
+52848/tcp filtered unknown
+63331/tcp filtered unknown
+Device type: specialized
+Running (JUST GUESSING): lwIP (85%)
+OS CPE: cpe:/a:lwip_project:lwip
+Aggressive OS guesses: lwIP 1.4.1 - 2.0.3 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 8 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 155.92 seconds

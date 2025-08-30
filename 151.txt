@@ -1,0 +1,36 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-08-30 22:18 +0700
+Nmap scan report for 103.18.181.151
+Host is up (0.0094s latency).
+Not shown: 978 closed tcp ports (reset)
+PORT      STATE    SERVICE         VERSION
+25/tcp    filtered smtp
+80/tcp    open     tcpwrapped
+139/tcp   filtered netbios-ssn
+445/tcp   filtered microsoft-ds
+524/tcp   filtered ncp
+563/tcp   filtered snews
+646/tcp   filtered ldp
+714/tcp   filtered iris-xpcs
+1048/tcp  filtered neod2
+1062/tcp  filtered veracity
+1080/tcp  filtered socks
+1863/tcp  filtered msnp
+1864/tcp  filtered paradym-31
+2107/tcp  filtered msmq-mgmt
+2702/tcp  filtered sms-xfer
+3323/tcp  filtered active-net
+4000/tcp  filtered remoteanything
+5009/tcp  filtered airport-admin
+5051/tcp  filtered ida-agent
+8011/tcp  filtered unknown
+8443/tcp  filtered https-alt
+32780/tcp filtered sometimes-rpc23
+Device type: specialized
+Running (JUST GUESSING): lwIP (85%)
+OS CPE: cpe:/a:lwip_project:lwip
+Aggressive OS guesses: lwIP 1.4.1 - 2.0.3 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 8 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 156.72 seconds

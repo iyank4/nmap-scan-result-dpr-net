@@ -1,0 +1,12 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-08-30 22:18 +0700
+Nmap scan report for 103.18.181.22
+Host is up (0.046s latency).
+Not shown: 950 filtered tcp ports (no-response), 49 filtered tcp ports (host-unreach)
+PORT   STATE SERVICE VERSION
+80/tcp open  http?
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+OS fingerprint not ideal because: Missing a closed TCP port so results incomplete
+No OS matches for host
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 165.45 seconds

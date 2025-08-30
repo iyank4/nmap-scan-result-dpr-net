@@ -1,0 +1,52 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-08-30 22:18 +0700
+Nmap scan report for 103.18.181.54
+Host is up (0.027s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE    VERSION
+80/tcp  open  http
+443/tcp open  ssl/https?
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.98%I=7%D=8/30%Time=68B31668%P=arm-apple-darwin24.4.0%r(H
+SF:TTPOptions,168,"HTTP/1\.1\x20301\x20Moved\x20Permanently\r\nDate:\x20Sa
+SF:t,\x2030\x20Aug\x202025\x2015:19:04\x20GMT\r\nContent-Type:\x20text/htm
+SF:l\r\nContent-Length:\x20157\r\nConnection:\x20close\r\nLocation:\x20htt
+SF:ps:///\r\nStrict-Transport-Security:\x20max-age=31536000;\r\n\r\n<html>
+SF:\r\n<head><title>301\x20Moved\x20Permanently</title></head>\r\n<body>\r
+SF:\n<center><h1>301\x20Moved\x20Permanently</h1></center>\r\n<hr><center>
+SF:</center>\r\n</body>\r\n</html>\r\n")%r(RTSPRequest,91,"<html>\r\n<head
+SF:><title>400\x20Bad\x20Request</title></head>\r\n<body>\r\n<center><h1>4
+SF:00\x20Bad\x20Request</h1></center>\r\n<hr><center></center>\r\n</body>\
+SF:r\n</html>\r\n")%r(X11Probe,113,"HTTP/1\.1\x20400\x20Bad\x20Request\r\n
+SF:Date:\x20Sat,\x2030\x20Aug\x202025\x2015:19:04\x20GMT\r\nContent-Type:\
+SF:x20text/html\r\nContent-Length:\x20145\r\nConnection:\x20close\r\n\r\n<
+SF:html>\r\n<head><title>400\x20Bad\x20Request</title></head>\r\n<body>\r\
+SF:n<center><h1>400\x20Bad\x20Request</h1></center>\r\n<hr><center></cente
+SF:r>\r\n</body>\r\n</html>\r\n")%r(FourOhFourRequest,18B,"HTTP/1\.1\x2030
+SF:1\x20Moved\x20Permanently\r\nDate:\x20Sat,\x2030\x20Aug\x202025\x2015:1
+SF:9:04\x20GMT\r\nContent-Type:\x20text/html\r\nContent-Length:\x20157\r\n
+SF:Connection:\x20close\r\nLocation:\x20https:///nice%20ports%2C/Tri%6Eity
+SF:\.txt%2ebak\r\nStrict-Transport-Security:\x20max-age=31536000;\r\n\r\n<
+SF:html>\r\n<head><title>301\x20Moved\x20Permanently</title></head>\r\n<bo
+SF:dy>\r\n<center><h1>301\x20Moved\x20Permanently</h1></center>\r\n<hr><ce
+SF:nter></center>\r\n</body>\r\n</html>\r\n")%r(RPCCheck,113,"HTTP/1\.1\x2
+SF:0400\x20Bad\x20Request\r\nDate:\x20Sat,\x2030\x20Aug\x202025\x2015:19:1
+SF:0\x20GMT\r\nContent-Type:\x20text/html\r\nContent-Length:\x20145\r\nCon
+SF:nection:\x20close\r\n\r\n<html>\r\n<head><title>400\x20Bad\x20Request</
+SF:title></head>\r\n<body>\r\n<center><h1>400\x20Bad\x20Request</h1></cent
+SF:er>\r\n<hr><center></center>\r\n</body>\r\n</html>\r\n")%r(DNSVersionBi
+SF:ndReqTCP,113,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Sat,\x2030
+SF:\x20Aug\x202025\x2015:19:10\x20GMT\r\nContent-Type:\x20text/html\r\nCon
+SF:tent-Length:\x20145\r\nConnection:\x20close\r\n\r\n<html>\r\n<head><tit
+SF:le>400\x20Bad\x20Request</title></head>\r\n<body>\r\n<center><h1>400\x2
+SF:0Bad\x20Request</h1></center>\r\n<hr><center></center>\r\n</body>\r\n</
+SF:html>\r\n");
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: specialized
+Running (JUST GUESSING): OSRAM embedded (85%)
+OS CPE: cpe:/h:osram:lightify
+Aggressive OS guesses: OSRAM Lightify ZigBee gateway (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 8 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 55.47 seconds

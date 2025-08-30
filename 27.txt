@@ -1,0 +1,86 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-08-30 22:18 +0700
+Nmap scan report for 103.18.181.27
+Host is up (0.020s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE   VERSION
+80/tcp  open  http      DPR Web Server
+443/tcp open  ssl/https DPR Web Server
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.98%I=7%D=8/30%Time=68B3166A%P=arm-apple-darwin24.4.0%r(G
+SF:etRequest,C1,"HTTP/1\.1\x20302\x20Found\r\nDate:\x20Sat,\x2030\x20Aug\x
+SF:202025\x2015:19:14\x20GMT\r\nServer:\x20DPR\x20Web\x20Server\r\nLocatio
+SF:n:\x20http://www\.dpr\.go\.id\r\nContent-Length:\x200\r\nConnection:\x2
+SF:0close\r\nContent-Type:\x20text/html;\x20charset=UTF-8\r\n\r\n")%r(HTTP
+SF:Options,C1,"HTTP/1\.1\x20302\x20Found\r\nDate:\x20Sat,\x2030\x20Aug\x20
+SF:2025\x2015:19:14\x20GMT\r\nServer:\x20DPR\x20Web\x20Server\r\nLocation:
+SF:\x20http://www\.dpr\.go\.id\r\nContent-Length:\x200\r\nConnection:\x20c
+SF:lose\r\nContent-Type:\x20text/html;\x20charset=UTF-8\r\n\r\n")%r(FourOh
+SF:FourRequest,170,"HTTP/1\.1\x20404\x20Not\x20Found\r\nDate:\x20Sat,\x203
+SF:0\x20Aug\x202025\x2015:19:24\x20GMT\r\nServer:\x20DPR\x20Web\x20Server\
+SF:r\nContent-Length:\x20196\r\nConnection:\x20close\r\nContent-Type:\x20t
+SF:ext/html;\x20charset=iso-8859-1\r\n\r\n<!DOCTYPE\x20HTML\x20PUBLIC\x20\
+SF:"-//IETF//DTD\x20HTML\x202\.0//EN\">\n<html><head>\n<title>404\x20Not\x
+SF:20Found</title>\n</head><body>\n<h1>Not\x20Found</h1>\n<p>The\x20reques
+SF:ted\x20URL\x20was\x20not\x20found\x20on\x20this\x20server\.</p>\n</body
+SF:></html>\n")%r(Help,190,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x2
+SF:0Sat,\x2030\x20Aug\x202025\x2015:19:44\x20GMT\r\nServer:\x20DPR\x20Web\
+SF:x20Server\r\nContent-Length:\x20226\r\nConnection:\x20close\r\nContent-
+SF:Type:\x20text/html;\x20charset=iso-8859-1\r\n\r\n<!DOCTYPE\x20HTML\x20P
+SF:UBLIC\x20\"-//IETF//DTD\x20HTML\x202\.0//EN\">\n<html><head>\n<title>40
+SF:0\x20Bad\x20Request</title>\n</head><body>\n<h1>Bad\x20Request</h1>\n<p
+SF:>Your\x20browser\x20sent\x20a\x20request\x20that\x20this\x20server\x20c
+SF:ould\x20not\x20understand\.<br\x20/>\n</p>\n</body></html>\n")%r(LPDStr
+SF:ing,190,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nDate:\x20Sat,\x2030\x20A
+SF:ug\x202025\x2015:19:55\x20GMT\r\nServer:\x20DPR\x20Web\x20Server\r\nCon
+SF:tent-Length:\x20226\r\nConnection:\x20close\r\nContent-Type:\x20text/ht
+SF:ml;\x20charset=iso-8859-1\r\n\r\n<!DOCTYPE\x20HTML\x20PUBLIC\x20\"-//IE
+SF:TF//DTD\x20HTML\x202\.0//EN\">\n<html><head>\n<title>400\x20Bad\x20Requ
+SF:est</title>\n</head><body>\n<h1>Bad\x20Request</h1>\n<p>Your\x20browser
+SF:\x20sent\x20a\x20request\x20that\x20this\x20server\x20could\x20not\x20u
+SF:nderstand\.<br\x20/>\n</p>\n</body></html>\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.98%T=SSL%I=7%D=8/30%Time=68B31674%P=arm-apple-darwin24.
+SF:4.0%r(GetRequest,2139,"HTTP/1\.1\x20200\x20OK\r\nDate:\x20Sat,\x2030\x2
+SF:0Aug\x202025\x2015:19:24\x20GMT\r\nServer:\x20DPR\x20Web\x20Server\r\nE
+SF:xpires:\x20Thu,\x2019\x20Nov\x201981\x2008:52:00\x20GMT\r\nCache-Contro
+SF:l:\x20no-store,\x20no-cache,\x20must-revalidate\r\nPragma:\x20no-cache\
+SF:r\nSet-Cookie:\x20PHPSESSID=eb0bbec4753ec986e37f1c2ede5c4698;\x20path=/
+SF:\r\nConnection:\x20close\r\nContent-Type:\x20text/html;\x20charset=UTF-
+SF:8\r\n\r\n<!DOCTYPE\x20html\x20PUBLIC\x20\"-//W3C//DTD\x20XHTML\x201\.0\
+SF:x20Transitional//EN\"\x20\"http://www\.w3\.org/TR/xhtml1/DTD/xhtml1-tra
+SF:nsitional\.dtd\">\r\n<html\x20xmlns=\"http://www\.w3\.org/1999/xhtml\">
+SF:\r\n\r\n<head>\r\n\t<meta\x20http-equiv=\"Content-Type\"\x20content=\"t
+SF:ext/html;\x20charset=UTF-8\"\x20/>\r\n\t<meta\x20name=\"title\"\x20CONT
+SF:ENT=\"PANITIA\x20SELEKSI\x20JABATAN\x20PIMPINAN\x20TINGGI\x20SEKRETARIA
+SF:T\x20JENDERAL\x20DPR\x20RI,\x20TAHUN\x202016\"\x20/>\r\n\t<meta\x20name
+SF:=\"description\"\x20CONTENT=\"Website\x20Resmi\x20Seleksi\x20Jabatan\x2
+SF:0Pimpinan\x20Tinggi\x20Setjen\x20DPR\x20RI\x202016\"\x20/>\r\n\t<meta\x
+SF:20name=\"keywords\"\x20CONTENT=\"setjen,dpr,indonesia,dewan,perwakilan,
+SF:rakyat,pemerintah,republik,pansel,panitia,seleks")%r(HTTPOptions,2139,"
+SF:HTTP/1\.1\x20200\x20OK\r\nDate:\x20Sat,\x2030\x20Aug\x202025\x2015:19:2
+SF:5\x20GMT\r\nServer:\x20DPR\x20Web\x20Server\r\nExpires:\x20Thu,\x2019\x
+SF:20Nov\x201981\x2008:52:00\x20GMT\r\nCache-Control:\x20no-store,\x20no-c
+SF:ache,\x20must-revalidate\r\nPragma:\x20no-cache\r\nSet-Cookie:\x20PHPSE
+SF:SSID=8fdadbba5634c09f2eb28c6656a41523;\x20path=/\r\nConnection:\x20clos
+SF:e\r\nContent-Type:\x20text/html;\x20charset=UTF-8\r\n\r\n<!DOCTYPE\x20h
+SF:tml\x20PUBLIC\x20\"-//W3C//DTD\x20XHTML\x201\.0\x20Transitional//EN\"\x
+SF:20\"http://www\.w3\.org/TR/xhtml1/DTD/xhtml1-transitional\.dtd\">\r\n<h
+SF:tml\x20xmlns=\"http://www\.w3\.org/1999/xhtml\">\r\n\r\n<head>\r\n\t<me
+SF:ta\x20http-equiv=\"Content-Type\"\x20content=\"text/html;\x20charset=UT
+SF:F-8\"\x20/>\r\n\t<meta\x20name=\"title\"\x20CONTENT=\"PANITIA\x20SELEKS
+SF:I\x20JABATAN\x20PIMPINAN\x20TINGGI\x20SEKRETARIAT\x20JENDERAL\x20DPR\x2
+SF:0RI,\x20TAHUN\x202016\"\x20/>\r\n\t<meta\x20name=\"description\"\x20CON
+SF:TENT=\"Website\x20Resmi\x20Seleksi\x20Jabatan\x20Pimpinan\x20Tinggi\x20
+SF:Setjen\x20DPR\x20RI\x202016\"\x20/>\r\n\t<meta\x20name=\"keywords\"\x20
+SF:CONTENT=\"setjen,dpr,indonesia,dewan,perwakilan,rakyat,pemerintah,repub
+SF:lik,pansel,panitia,seleks");
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: WAP
+Running (JUST GUESSING): Linux 2.6.X (85%)
+OS CPE: cpe:/o:linux:linux_kernel:2.6.22
+Aggressive OS guesses: OpenWrt Kamikaze 7.09 (Linux 2.6.22) (85%)
+No exact OS matches for host (test conditions non-ideal).
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 162.61 seconds

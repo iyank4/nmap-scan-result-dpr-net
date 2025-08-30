@@ -1,0 +1,16 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-08-30 22:18 +0700
+Warning: 103.18.181.90 giving up on port because retransmission cap hit (6).
+Nmap scan report for 103.18.181.90
+Host is up (0.010s latency).
+Not shown: 952 closed tcp ports (reset), 47 filtered tcp ports (no-response)
+PORT   STATE SERVICE VERSION
+80/tcp open  http?
+Device type: specialized
+Running (JUST GUESSING): lwIP (85%)
+OS CPE: cpe:/a:lwip_project:lwip
+Aggressive OS guesses: lwIP 1.4.1 - 2.0.3 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 8 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 165.80 seconds

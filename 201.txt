@@ -1,0 +1,54 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-08-30 22:52 +0700
+Nmap scan report for 103.18.181.201
+Host is up (0.011s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE    VERSION
+80/tcp  open  http-proxy F5 BIG-IP load balancer http proxy
+443/tcp open  ssl/https  DPR Web Server
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port443-TCP:V=7.98%T=SSL%I=7%D=8/30%Time=68B31E5B%P=arm-apple-darwin24.
+SF:4.0%r(GetRequest,416F,"HTTP/1\.1\x20200\x20OK\r\nDate:\x20Sat,\x2030\x2
+SF:0Aug\x202025\x2015:52:45\x20GMT\r\nServer:\x20DPR\x20Web\x20Server\r\nS
+SF:et-Cookie:\x20PHPSESSID=e64n8ahlrnr7i0b40teeu5gtn5;\x20path=/;\x20HttpO
+SF:nly\r\nExpires:\x20Thu,\x2019\x20Nov\x201981\x2008:52:00\x20GMT\r\nCach
+SF:e-Control:\x20no-store,\x20no-cache,\x20must-revalidate,\x20post-check=
+SF:0,\x20pre-check=0\r\nPragma:\x20no-cache\r\nVary:\x20Accept-Encoding\r\
+SF:nConnection:\x20close\r\nContent-Type:\x20text/html;\x20charset=UTF-8\r
+SF:\n\r\n<!DOCTYPE\x20html>\n<html\x20lang=\"id\">\n<head>\n\t<title>Dewan
+SF:\x20Perwakilan\x20Rakyat</title>\t<meta\x20property=\"og:image:alt\"\x2
+SF:0content=\"Website\x20DPR\x20RI\"\x20/>\n\t<meta\x20property=\"og:type\
+SF:"\x20content=\"website\"\x20/>\n\t<meta\x20property=\"og:url\"\x20conte
+SF:nt=\"http://www\.dpr\.go\.id\"\x20/>\r\n<meta\x20property=\"og:title\"\
+SF:x20content=\"Situs\x20Dewan\x20Perwakilan\x20Rakyat\x20Republik\x20Indo
+SF:nesia\x20-\x20DPR\x20RI\"\x20/>\r\n<meta\x20property=\"og:description\"
+SF:\x20content=\"Website\x20Resmi\x20Dewan\x20Perwakilan\x20Rakyat\x20Repu
+SF:blik\x20Indonesia\"\x20/>\t\n\t<meta\x20charset=\"utf-8\"\x20/>\n\t<met
+SF:a\x20http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge,chrome=1")%r(H
+SF:TTPOptions,416F,"HTTP/1\.1\x20200\x20OK\r\nDate:\x20Sat,\x2030\x20Aug\x
+SF:202025\x2015:52:47\x20GMT\r\nServer:\x20DPR\x20Web\x20Server\r\nSet-Coo
+SF:kie:\x20PHPSESSID=06muchhq83palr1evlne7a6jf5;\x20path=/;\x20HttpOnly\r\
+SF:nExpires:\x20Thu,\x2019\x20Nov\x201981\x2008:52:00\x20GMT\r\nCache-Cont
+SF:rol:\x20no-store,\x20no-cache,\x20must-revalidate,\x20post-check=0,\x20
+SF:pre-check=0\r\nPragma:\x20no-cache\r\nVary:\x20Accept-Encoding\r\nConne
+SF:ction:\x20close\r\nContent-Type:\x20text/html;\x20charset=UTF-8\r\n\r\n
+SF:<!DOCTYPE\x20html>\n<html\x20lang=\"id\">\n<head>\n\t<title>Dewan\x20Pe
+SF:rwakilan\x20Rakyat</title>\t<meta\x20property=\"og:image:alt\"\x20conte
+SF:nt=\"Website\x20DPR\x20RI\"\x20/>\n\t<meta\x20property=\"og:type\"\x20c
+SF:ontent=\"website\"\x20/>\n\t<meta\x20property=\"og:url\"\x20content=\"h
+SF:ttp://www\.dpr\.go\.id\"\x20/>\r\n<meta\x20property=\"og:title\"\x20con
+SF:tent=\"Situs\x20Dewan\x20Perwakilan\x20Rakyat\x20Republik\x20Indonesia\
+SF:x20-\x20DPR\x20RI\"\x20/>\r\n<meta\x20property=\"og:description\"\x20co
+SF:ntent=\"Website\x20Resmi\x20Dewan\x20Perwakilan\x20Rakyat\x20Republik\x
+SF:20Indonesia\"\x20/>\t\n\t<meta\x20charset=\"utf-8\"\x20/>\n\t<meta\x20h
+SF:ttp-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge,chrome=1");
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: specialized
+Running (JUST GUESSING): OSRAM embedded (85%)
+OS CPE: cpe:/h:osram:lightify
+Aggressive OS guesses: OSRAM Lightify ZigBee gateway (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 8 hops
+Service Info: Device: load balancer
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 164.62 seconds

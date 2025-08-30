@@ -1,0 +1,62 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-08-30 22:54 +0700
+Nmap scan report for 103.18.181.204
+Host is up (0.0077s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE    VERSION
+80/tcp  open  http-proxy F5 BIG-IP load balancer http proxy
+443/tcp open  ssl/https  DPR Web Server
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port443-TCP:V=7.98%T=SSL%I=7%D=8/30%Time=68B31EAF%P=arm-apple-darwin24.
+SF:4.0%r(GetRequest,2139,"HTTP/1\.1\x20200\x20OK\r\nDate:\x20Sat,\x2030\x2
+SF:0Aug\x202025\x2015:54:23\x20GMT\r\nServer:\x20DPR\x20Web\x20Server\r\nE
+SF:xpires:\x20Thu,\x2019\x20Nov\x201981\x2008:52:00\x20GMT\r\nCache-Contro
+SF:l:\x20no-store,\x20no-cache,\x20must-revalidate\r\nPragma:\x20no-cache\
+SF:r\nSet-Cookie:\x20PHPSESSID=43a8b10c5fceecd774daf3a87df8abe1;\x20path=/
+SF:\r\nConnection:\x20close\r\nContent-Type:\x20text/html;\x20charset=UTF-
+SF:8\r\n\r\n<!DOCTYPE\x20html>\r\n<!--\x20saved\x20from\x20url=\(0041\)htt
+SF:p://pengaduanbaru\.dpr\.go\.id/\x20-->\r\n<html\x20class=\"no-touch\"><
+SF:head><meta\x20http-equiv=\"Content-Type\"\x20content=\"text/html;\x20ch
+SF:arset=UTF-8\">\r\n\x20\x20\x20\x20\x20\x20\x20\x20\r\n\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<title>Pengaduan\x20dan\x20Aspi
+SF:rasi\x20Masyarakat\x20-\x20Dewan\x20Perwakilan\x20Rakyat\x20Republik\x2
+SF:0Indonesia</title>\r\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<meta\x20name=\"descript
+SF:ion\"\x20content=\"Website\x20resmi\x20pengaduan\x20dan\x20aspirasi\x20
+SF:masyarakat\x20Dewan\x20Perwakilan\x20Rakyat\x20Republik\x20Indonesia\">
+SF:\r\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20<meta\x20name=\"keywords\"\x20content=\"pe
+SF:ngaduan,\x20aspirasi,\x20masyarakat,\x20dpr\x20ri\">\r\n\r\n\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\r\n\x20\x20\x20\x20\x20\x20\x20\x20<m")%r(HTTPOpt
+SF:ions,2139,"HTTP/1\.1\x20200\x20OK\r\nDate:\x20Sat,\x2030\x20Aug\x202025
+SF:\x2015:54:23\x20GMT\r\nServer:\x20DPR\x20Web\x20Server\r\nExpires:\x20T
+SF:hu,\x2019\x20Nov\x201981\x2008:52:00\x20GMT\r\nCache-Control:\x20no-sto
+SF:re,\x20no-cache,\x20must-revalidate\r\nPragma:\x20no-cache\r\nSet-Cooki
+SF:e:\x20PHPSESSID=3055c6a040d1b23192b6f8ccf01bc0b6;\x20path=/\r\nConnecti
+SF:on:\x20close\r\nContent-Type:\x20text/html;\x20charset=UTF-8\r\n\r\n<!D
+SF:OCTYPE\x20html>\r\n<!--\x20saved\x20from\x20url=\(0041\)http://pengadua
+SF:nbaru\.dpr\.go\.id/\x20-->\r\n<html\x20class=\"no-touch\"><head><meta\x
+SF:20http-equiv=\"Content-Type\"\x20content=\"text/html;\x20charset=UTF-8\
+SF:">\r\n\x20\x20\x20\x20\x20\x20\x20\x20\r\n\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20<title>Pengaduan\x20dan\x20Aspirasi\x20Masy
+SF:arakat\x20-\x20Dewan\x20Perwakilan\x20Rakyat\x20Republik\x20Indonesia</
+SF:title>\r\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20<meta\x20name=\"description\"\x20con
+SF:tent=\"Website\x20resmi\x20pengaduan\x20dan\x20aspirasi\x20masyarakat\x
+SF:20Dewan\x20Perwakilan\x20Rakyat\x20Republik\x20Indonesia\">\r\n\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20<meta\x20name=\"keywords\"\x20content=\"pengaduan,\x20
+SF:aspirasi,\x20masyarakat,\x20dpr\x20ri\">\r\n\r\n\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\r\n\x20\x20\x20\x20\x20\x20\x20\x20<m");
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: specialized
+Running (JUST GUESSING): OSRAM embedded (85%)
+OS CPE: cpe:/h:osram:lightify
+Aggressive OS guesses: OSRAM Lightify ZigBee gateway (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 8 hops
+Service Info: Device: load balancer
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 157.06 seconds
